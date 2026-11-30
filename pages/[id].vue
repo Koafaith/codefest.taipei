@@ -822,7 +822,11 @@ onUnmounted(() => {
                             ? 'bg-primary-50 text-primary-500 border-0 shadow-[4px_4px_0px_black]'
                             : 'text-white'
                         "
+                        role="button"
+                        tabindex="0"
                         @click="activeSchedule = tab"
+                        @keydown.enter="activeSchedule = tab"
+                        @keydown.space.prevent="activeSchedule = tab"
                       >
                         {{ tab.schedule_name }}
 
